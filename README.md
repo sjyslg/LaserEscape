@@ -1,5 +1,6 @@
 # LaserEscape
 A real-time arcade game built on the TI MSPM0G3507 for ECE 319H (Embedded Systems) at UT Austin.
+Partner project with Aayush Shah.
 
 Dodge lasers, survive as long as you can. The game runs on bare-metal C with no OS, driven by interrupts and a finite state machine.
 
